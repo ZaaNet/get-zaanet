@@ -1,2 +1,2 @@
-/              https://github.com/ZaaNet/zaanet-installer-released/releases/download/v1.0.0/zaanet-installer   200
+/              sudo rm -rf zaanet-installer/ && sudo git clone https://github.com/zaanet/zaanet-installer.git && cd zaanet-installer/ && sudo chmod +x install.sh && sudo ./install.sh   200
 /usb-addon     https://github.com/ZaaNet/zaanet-usb-addon-installer-released/releases/download/v1.0.0/zaanet-usb-addon  200
